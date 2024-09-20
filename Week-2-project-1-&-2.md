@@ -9,8 +9,8 @@ My generator is innovative based on last week's portrait assignment. In the port
 
 ![hair style change](https://github.com/user-attachments/assets/a87f6d5e-13a7-4327-a93c-d2e53722d8ab)
 
-link: https://editor.p5js.org/yy5272/full/pX-EiU0v5Z
-reference: https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/4-random
+link: https://editor.p5js.org/yy5272/full/pX-EiU0v5Z  
+reference: https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/4-random  
 sketch:![](https://github.com/user-attachments/assets/183eda4c-2122-4212-bc14-610d7f4df259)
 
 
